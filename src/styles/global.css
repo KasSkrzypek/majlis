@@ -194,6 +194,11 @@ button {
   color: var(--muted);
 }
 
+/* Same gap above the rule as below the time-range chips on the Events page. */
+.tagline + .squiggle {
+  margin-top: var(--space-3);
+}
+
 /* Chips: time range and filter options */
 .ranges,
 .chips {
@@ -397,6 +402,11 @@ button {
 /* Event rows */
 .cards > li + li {
   border-top: 1px solid var(--line);
+}
+
+/* Saved list has no day heading above it, so it needs its own breathing room. */
+.cards--saved {
+  margin-top: var(--space-5);
 }
 
 .card {

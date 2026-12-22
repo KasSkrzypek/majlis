@@ -400,7 +400,7 @@ export default function EventsApp({ events, vocab, buildToday }: Props) {
           ) : (
             <>
               {savedUpcoming.length > 0 && (
-                <ul className="cards">{savedUpcoming.map((e) => card(e, true))}</ul>
+                <ul className="cards cards--saved">{savedUpcoming.map((e) => card(e, true))}</ul>
               )}
               {savedPast.length > 0 && (
                 <section className="day day--past" aria-labelledby="day-past">

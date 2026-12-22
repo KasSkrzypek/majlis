@@ -37,8 +37,8 @@ An event looks like this:
   "venueId": "example-venue",
   "organiserIds": ["example-organisation"],
   "category": "Talks and literature",
-  "languages": ["German", "Persian"],
-  "culturalAssociations": ["Persian"],
+  "languages": ["German", "Farsi"],
+  "culturalAssociations": ["SWANA"],
   "price": { "type": "donation", "text": "suggested €5" },
   "sourceUrl": "https://example.org/events/reading",
   "verification": { "status": "verified", "lastChecked": "2026-12-22" }

@@ -2,17 +2,14 @@
   "languages": [
     "Arabic",
     "English",
-    "German",
-    "Persian"
+    "Farsi",
+    "German"
   ],
   "culturalAssociations": [
     "African",
     "Central Asian",
     "Latin American",
-    "Lebanese",
-    "North African",
-    "Palestinian",
-    "Persian",
-    "South Asian"
+    "South Asian",
+    "SWANA"
   ]
 }
