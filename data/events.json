@@ -1,0 +1,1074 @@
+[
+  {
+    "id": "2026-06-07-fractured-lifeworlds",
+    "title": "Fractured Lifeworlds",
+    "description": "Long-running exhibition on Ovaherero and Nama claims for justice across generations, developed with Namibian community organisations. Closed 23 Dec to 4 Jan.",
+    "start": "2026-06-07",
+    "end": "2027-04-30",
+    "venueId": "spore-initiative",
+    "organiserIds": [
+      "spore-initiative"
+    ],
+    "category": "Exhibition",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "culturalAssociations": [
+      "African"
+    ],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-09-10-kreuzberg-kunst-und-migration-seit-1960",
+    "title": "Kreuzberg: Kunst und Migration seit 1960",
+    "description": "Group show of around 130 works on the experiences of so-called guest workers and later generations in Kreuzberg: migration, exile, housing, racism, resistance and solidarity.",
+    "start": "2026-09-10",
+    "end": "2027-01-17",
+    "venueId": "gropius-bau",
+    "organiserIds": [
+      "gropius-bau"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€15 / €10 reduced"
+    },
+    "sourceUrl": "https://www.berlinerfestspiele.de/en/gropius-bau/programm/2026/ausstellungen/kreuzberg",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-09-11-jeewi-lee-residual-memories",
+    "title": "Jeewi Lee: Residual Memories",
+    "description": "First institutional solo show in Berlin by the GASAG Art Prize 2026 winner: paintings, sculptures and installations centred on sand as a scarce everyday material.",
+    "start": "2026-09-11",
+    "end": "2027-04-05",
+    "venueId": "berlinische-galerie",
+    "organiserIds": [
+      "berlinische-galerie"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€14 / €7 reduced"
+    },
+    "sourceUrl": "https://berlinischegalerie.de/en/exhibitions/current/jeewi-lee/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-09-12-carrie-mae-weems-the-heart-of-the-matter",
+    "title": "Carrie Mae Weems: The Heart of the Matter",
+    "description": "Retrospective with more than a hundred photographs and videos from four decades, dealing with power, memory, race and who gets to be seen in images.",
+    "start": "2026-09-12",
+    "end": "2027-02-03",
+    "venueId": "c-o-berlin",
+    "organiserIds": [
+      "c-o-berlin"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€15 / €8 reduced"
+    },
+    "sourceUrl": "https://co-berlin.org/en/programm/ausstellungen/carrie-mae-weems",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-09-12-stelios-kallinikou-cliffs-among-dreams",
+    "title": "Stelios Kallinikou: Cliffs Among Dreams",
+    "description": "After Nature Prize 26 show: photographs, films and assemblages on Cyprus's Akrotiri peninsula, where a British military base and a major bird wetland overlap.",
+    "start": "2026-09-12",
+    "end": "2027-01-20",
+    "venueId": "c-o-berlin",
+    "organiserIds": [
+      "c-o-berlin"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€15 / €8 reduced"
+    },
+    "sourceUrl": "https://co-berlin.org/en/program/exhibitions/stelios-kallinikou",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-09-12-the-architects-or-how-to-exhibit-failed-hopes",
+    "title": "The Architects, or How to Exhibit Failed Hopes",
+    "description": "Exhibition on postmodern architecture in the late GDR, starting from the DEFA film Die Architekten and the Marzahn estate. Open Thu and Sat 15-19h; closed 24 and 31 Dec.",
+    "start": "2026-09-12",
+    "end": "2027-02-27",
+    "venueId": "station-urbaner-kulturen-ngbk-hellersdorf",
+    "organiserIds": [
+      "ngbk"
+    ],
+    "category": "Exhibition",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://ngbk.de/en/programm/programm/die-architekten",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-10-09-christoph-schlingensief-es-ist-nicht-mehr-mein-problem-mach",
+    "title": "Christoph Schlingensief: Es ist nicht mehr mein Problem, macht eure Scheiße alleine",
+    "description": "Survey of Christoph Schlingensief's actions, theatre, opera, film and art across eight rooms, opening with the installation Kaprow City in the atrium.",
+    "start": "2026-10-09",
+    "end": "2027-01-17",
+    "venueId": "gropius-bau",
+    "organiserIds": [
+      "gropius-bau"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€15 / €10 reduced"
+    },
+    "sourceUrl": "https://www.berlinerfestspiele.de/en/gropius-bau/programm/2026/ausstellungen/christoph-schlingensief",
+    "ticketUrl": "https://tickets.kbb.eu/kbb.webshop/webticket/shop?page=timeslot&language=en",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-10-09-lovis-corinth-then-came-berlin",
+    "title": "Lovis Corinth: Then Came Berlin!",
+    "description": "Traces the painter's rise after his 1901 move from Munich to Berlin: his circle, his painting school that mainly taught women, and his work for Berlin theatres.",
+    "start": "2026-10-09",
+    "end": "2027-01-25",
+    "venueId": "berlinische-galerie",
+    "organiserIds": [
+      "berlinische-galerie"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€14 / €7 reduced"
+    },
+    "sourceUrl": "https://berlinischegalerie.de/en/exhibitions/current/lovis-corinth-then-came-berlin/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-10-17-palastina-zwischen-augen",
+    "title": "Palästina zwischen Augen",
+    "description": "Group show of film, installation, sound, photography and drawing on how Palestine is perceived in Germany. Closed 24, 25, 31 Dec and 1 Jan; finissage with curators' panel 3 Jan, 15:00.",
+    "start": "2026-10-17",
+    "end": "2027-01-03",
+    "venueId": "ngbk",
+    "organiserIds": [
+      "ngbk"
+    ],
+    "category": "Exhibition",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "culturalAssociations": [
+      "Palestinian"
+    ],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://ngbk.de/en/programm/programm/palaestina-zwischen-augen",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-10-17-rafik-greiss-the-city-and-the-city",
+    "title": "Rafik Greiss – The City and the City",
+    "description": "First institutional solo show by the artist, built around a newly commissioned film essay about figures waiting in desert landscapes, shown with black-and-white photographs.",
+    "start": "2026-10-17",
+    "end": "2027-01-10",
+    "venueId": "kw-institute-for-contemporary-art",
+    "organiserIds": [
+      "kw-institute-for-contemporary-art"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€10 / €6 reduced"
+    },
+    "sourceUrl": "https://www.kw-berlin.de/en/exhibitions/rafik-greiss-the-city-and-the-city",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-10-17-susan-hiller-bad-dreams",
+    "title": "Susan Hiller – Bad Dreams",
+    "description": "First Berlin survey of the British artist (1940-2019): around 27 video, sound and installation works from five decades dealing with dreams, trance and uncanny phenomena.",
+    "start": "2026-10-17",
+    "end": "2027-01-10",
+    "venueId": "kw-institute-for-contemporary-art",
+    "organiserIds": [
+      "kw-institute-for-contemporary-art"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€10 / €6 reduced"
+    },
+    "sourceUrl": "https://www.kw-berlin.de/en/exhibitions/susan-hiller-bad-dreams",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-11-12-dancing-between-worlds-patricio-bunster-in-chile-and-german",
+    "title": "Dancing Between Worlds: Patricio Bunster in Chile and Germany",
+    "description": "Panel exhibition on the Chilean dancer and choreographer Patricio Bunster, who worked in exile in the GDR after the 1973 coup. Closed 23 December to 3 January.",
+    "start": "2026-11-12",
+    "end": "2027-01-29",
+    "venueId": "archives-of-the-akademie-der-kunste",
+    "organiserIds": [
+      "akademie-der-kunste"
+    ],
+    "category": "Exhibition",
+    "languages": [
+      "German"
+    ],
+    "culturalAssociations": [
+      "Latin American"
+    ],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://adk.de/en/programme/event-calendar/2026/11/dancing-between-worlds-patricio-bunster-in-chile-and-germany/596604",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-11-22-children-in-exile-art-loss-and-new-beginnings",
+    "title": "Children in Exile – Art, Loss and New Beginnings",
+    "description": "Documentary exhibition on the children of artists who fled the Nazi regime between 1933 and 1945, told through photographs, letters and manuscripts. Ages 8 and up.",
+    "start": "2026-11-22",
+    "end": "2027-06-06",
+    "venueId": "akademie-der-kunste-pariser-platz-max-liebermann-hall",
+    "organiserIds": [
+      "akademie-der-kunste"
+    ],
+    "category": "Exhibition",
+    "languages": [
+      "German"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://adk.de/en/programme/event-calendar/2027/01/children-in-exile-art-loss-and-new-beginnings/596796",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-12-02-neozoon",
+    "title": "NEOZOON",
+    "description": "Three found-footage films from the series LAST THINGS by the women artists' collective, on how Christian ideas of creation, heaven and hell shape our relation to nature.",
+    "start": "2026-12-02",
+    "end": "2027-02-22",
+    "venueId": "berlinische-galerie",
+    "organiserIds": [
+      "berlinische-galerie"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€14 / €7 reduced"
+    },
+    "sourceUrl": "https://berlinischegalerie.de/en/exhibitions/current/neozoon/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-12-12-loss-gives-rise-to-longing",
+    "title": "Loss Gives Rise to Longing",
+    "description": "Exhibition of sound recordings, photographs, embroidery and songs tracing North African soldiers and workers forced into the First World War. Closed 23 Dec to 4 Jan.",
+    "start": "2026-12-12",
+    "end": "2027-02-28",
+    "venueId": "spore-initiative",
+    "organiserIds": [
+      "spore-initiative"
+    ],
+    "category": "Exhibition",
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "culturalAssociations": [
+      "North African"
+    ],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-12-26-guided-tour-in-english-lovis-corinth",
+    "title": "Guided Tour in English: Lovis Corinth",
+    "description": "60-minute guided tour of the Lovis Corinth exhibition. No advance booking; sign up in the foyer. Repeats on 2, 4, 9, 16 and 23 January.",
+    "start": "2026-12-26T16:15",
+    "end": "2026-12-26T17:15",
+    "venueId": "berlinische-galerie",
+    "organiserIds": [
+      "berlinische-galerie"
+    ],
+    "category": "Talks and literature",
+    "languages": [
+      "English"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "Included in museum admission (€14 / €7 reduced)"
+    },
+    "sourceUrl": "https://berlinischegalerie.de/en/event/guided-tour-in-english-lovis-corinth/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-03-free-sunday",
+    "title": "Free Sunday",
+    "description": "Free admission to all exhibitions at the Berlinische Galerie for the day. Time-slot tickets should be booked online in advance; a few are available at the desk.",
+    "start": "2027-01-03T10:00",
+    "end": "2027-01-03T18:00",
+    "venueId": "berlinische-galerie",
+    "organiserIds": [
+      "berlinische-galerie"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://berlinischegalerie.de/en/event/free-sunday/",
+    "ticketUrl": "https://berlinischegalerie.de/en/tickets/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-08-palm-readings",
+    "title": "Palm Readings",
+    "description": "One-on-one palm reading sessions offered alongside the Susan Hiller exhibition, which participants visit first. Registration by email required.",
+    "start": "2027-01-08T17:00",
+    "end": "2027-01-08T19:00",
+    "venueId": "kw-institute-for-contemporary-art",
+    "organiserIds": [
+      "kw-institute-for-contemporary-art"
+    ],
+    "category": "Workshop",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "Included in exhibition ticket"
+    },
+    "sourceUrl": "https://www.kw-berlin.de/en/events/palm-readings",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-08-7038634357",
+    "title": "7038634357",
+    "description": "Ambient concert by New York musician Neo Gibson inside KOO JEONG A's installation on the 4th floor; relaxed format, about 60 minutes, doors 19:45.",
+    "start": "2027-01-08T20:00",
+    "end": "2027-01-08T21:30",
+    "venueId": "kw-institute-for-contemporary-art",
+    "organiserIds": [
+      "kw-institute-for-contemporary-art"
+    ],
+    "category": "Music and sound",
+    "languages": [
+      "English"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€12 / €10"
+    },
+    "sourceUrl": "https://www.kw-berlin.de/en/events/703863457-concert",
+    "ticketUrl": "https://kw-shop.visitate.net/de/tickets/2045",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-09-chamber-of-wonders-photographs-from-the-darkroom",
+    "title": "Chamber of Wonders: Photographs from the Darkroom",
+    "description": "Junior workshop for ages 10 to 13 on camera-less photography: making photograms in the darkroom with an enlarger and photo paper. Registration by email.",
+    "start": "2027-01-09T11:00",
+    "end": "2027-01-09T16:00",
+    "venueId": "c-o-berlin-education",
+    "organiserIds": [
+      "c-o-berlin"
+    ],
+    "category": "Workshop",
+    "languages": [
+      "German"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€30"
+    },
+    "sourceUrl": "https://co-berlin.org/en/events/chamber-wonders",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-09-alina-schmuch-mouth-of-the-waterway-in-conversation-with-be",
+    "title": "Alina Schmuch – Mouth of the Waterway, in conversation with Beny Wagner, Britta Peters and Jan Wenzel",
+    "description": "Book launch and talk on an artist book about hidden water infrastructure in the Ruhr region, drawing on archive photographs. Part of the BPA// show Undercurrents. Online registration.",
+    "start": "2027-01-09T14:00",
+    "end": "2027-01-09T15:30",
+    "venueId": "kw-institute-for-contemporary-art",
+    "organiserIds": [
+      "kw-institute-for-contemporary-art"
+    ],
+    "category": "Talks and literature",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free",
+      "text": "registration required"
+    },
+    "sourceUrl": "https://www.kw-berlin.de/en/events/alina-schmuch-mouth-of-the-waterway-in-conversation-with-beny-wagner-britta-peters-and-jan-wenzel",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-09-sickness-international-protocol-revolution-a-child-comes-in",
+    "title": "Sickness International – Protocol: Revolution (A child comes into the world)",
+    "description": "Lecture performance in which an intruder takes over an installation modelled on Chile's 1970s Cybersyn planning project. Part of the BPA// show Undercurrents. Online registration.",
+    "start": "2027-01-09T16:00",
+    "venueId": "kw-institute-for-contemporary-art",
+    "organiserIds": [
+      "kw-institute-for-contemporary-art"
+    ],
+    "category": "Performance",
+    "languages": [
+      "English"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free",
+      "text": "registration required"
+    },
+    "sourceUrl": "https://www.kw-berlin.de/en/events/sickness-international-protocol-revolution-a-child-comes-into-the-world",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-12-governing-farmland-democratically-lessons-from-mali-s-land",
+    "title": "Governing Farmland Democratically: Lessons from Mali's Land Commissions",
+    "description": "Film screening and panel on how local land commissions in Mali manage common farmland, and what that could mean for farmland governance in Germany.",
+    "start": "2027-01-12T18:00",
+    "end": "2027-01-12T20:00",
+    "venueId": "spore-initiative",
+    "organiserIds": [
+      "spore-initiative"
+    ],
+    "category": "Film",
+    "languages": [
+      "German",
+      "French"
+    ],
+    "culturalAssociations": [
+      "African"
+    ],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://spore-initiative.org/en/programming/participate/governing-farmland-democratically-lessons-from-malis-land-commissions",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-12-exhibition-opening-non-return-by-vaiva-monika-lanskoronskyt",
+    "title": "Exhibition opening: “(Non)return” by Vaiva Monika Lanskoronskytė",
+    "description": "Opening of a show of experimental prints, found objects and installations by the Berlin-based Lithuanian artist, on memory, loss, migration and belonging.",
+    "start": "2027-01-12T19:00",
+    "venueId": "panda-platforma",
+    "organiserIds": [
+      "panda-platforma"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "unknown"
+    },
+    "sourceUrl": "https://panda-platforma.berlin/events/exhibition-opening-non-return-by-vaiva-monika-lanskoronskyt/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-13-pandajazz-die-enttauschung",
+    "title": "PANDAjazz: Die Enttäuschung",
+    "description": "Free-improvising, mostly unamplified jazz quartet with Rudi Mahall, Axel Dörner, Jan Roder and Kasper Tom. Doors 20:00, start 20:30.",
+    "start": "2027-01-13T20:00",
+    "venueId": "panda-platforma",
+    "organiserIds": [
+      "panda-platforma"
+    ],
+    "category": "Music and sound",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€15"
+    },
+    "sourceUrl": "https://panda-platforma.berlin/events/pandajazz-die-entt-uschung/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-14-palestine-study-forum",
+    "title": "Palestine Study Forum",
+    "description": "Student-led colloquium for discussing BA, MA and PhD research related to Palestine. Meets every other Thursday from 14 January; for adults, registration required.",
+    "start": "2027-01-14T17:30",
+    "end": "2027-01-14T19:30",
+    "venueId": "spore-initiative",
+    "organiserIds": [
+      "spore-initiative"
+    ],
+    "category": "Talks and literature",
+    "languages": [
+      "English"
+    ],
+    "culturalAssociations": [
+      "Palestinian"
+    ],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://spore-initiative.org/en/programming/participate/palestine-study-forum",
+    "ticketUrl": "https://www.surveymonkey.com/r/CD8LKR6",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-14-curator-s-tour-after-nature-prize-26-with-katharina-taschne",
+    "title": "Curator's Tour: After Nature Prize 26 with Katharina Täschner",
+    "description": "Curator-led tour of the double exhibition by prize winners Stelios Kallinikou and Susanne Kriemann, on what photography can show of things that cannot be seen.",
+    "start": "2027-01-14T18:00",
+    "end": "2027-01-14T19:00",
+    "venueId": "c-o-berlin",
+    "organiserIds": [
+      "c-o-berlin"
+    ],
+    "category": "Talks and literature",
+    "languages": [
+      "German"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "with exhibition ticket (€15 / €8)"
+    },
+    "sourceUrl": "https://co-berlin.org/en/events/curators-tour-11",
+    "ticketUrl": "https://co-berlin.org/en/visit/event-tickets#/experience/BTM00020101197276772",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-14-ngbk-lecture-femme-antifascism-and-weak-resistance-today",
+    "title": "nGbK Lecture: Femme antifascism and weak resistance today?",
+    "description": "Lecture and talk by cultural theorist Ewa Majewska on feminist, queer and trans approaches to antifascism, moderated by Ingo Arend.",
+    "start": "2027-01-14T19:00",
+    "venueId": "ngbk",
+    "organiserIds": [
+      "ngbk"
+    ],
+    "category": "Talks and literature",
+    "languages": [
+      "English"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://ngbk.de/en/programm/termine/ngbk-lecture-femme-antifascism-and-weak-resistance-today",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-15-our-seeds-are-our-roots-imagining-agroecological-futures",
+    "title": "Our Seeds Are Our Roots: Imagining Agroecological Futures",
+    "description": "Workshop with Serge Harfouche of Buzuruna Juzuruna, a seed-saving farm collective in Lebanon's Bekaa Valley. For adults, registration required.",
+    "start": "2027-01-15T18:00",
+    "end": "2027-01-15T21:00",
+    "venueId": "spore-initiative",
+    "organiserIds": [
+      "spore-initiative"
+    ],
+    "category": "Workshop",
+    "languages": [
+      "English"
+    ],
+    "culturalAssociations": [
+      "Lebanese"
+    ],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://spore-initiative.org/en/programming/participate/our-seeds-are-our-roots-imagining-agroecological-futures",
+    "ticketUrl": "https://forms.cloud.microsoft/e/eyBr8RHkBY",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-15-six-years-the-generativization-of-the-arts-2018-2024",
+    "title": "Six Years. The Generativization of the Arts, 2018–2024",
+    "description": "Book premiere with reading and talk on how artists worked with generative AI in its first years, with the editors Jenni Bohn and Daniel Falb and guests.",
+    "start": "2027-01-15T19:00",
+    "venueId": "akademie-der-kunste-hanseatenweg-clubroom",
+    "organiserIds": [
+      "akademie-der-kunste"
+    ],
+    "category": "Talks and literature",
+    "languages": [
+      "English"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://adk.de/en/programme/event-calendar/2027/01/six-years-the-generativization-of-the-arts-2018-2024/596765",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-15-marenera-pizzica-italienische-volksmusik",
+    "title": "Marenera: Pizzica & italienische Volksmusik",
+    "description": "Ensemble playing southern Italian folk and dance music from Apulia, Campania and Sicily; the audience is invited to dance. Doors 20:00, start 20:30.",
+    "start": "2027-01-15T20:00",
+    "venueId": "panda-platforma",
+    "organiserIds": [
+      "panda-platforma"
+    ],
+    "category": "Music and sound",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€13 online / €15 box office"
+    },
+    "sourceUrl": "https://panda-platforma.berlin/events/marenera-pizzica-italienische-volksmusik/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-16-correspondance-darkness-camouflage-consciousness",
+    "title": "Correspondance (Darkness) & Camouflage Consciousness",
+    "description": "Performance by Murat Adash in near-total darkness (about 45 min), followed by a book launch conversation with JP Raether. Doors 17:30; registration by email required.",
+    "start": "2027-01-16T18:00",
+    "venueId": "ngbk",
+    "organiserIds": [
+      "ngbk"
+    ],
+    "category": "Performance",
+    "languages": [
+      "English"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free",
+      "text": "registration required"
+    },
+    "sourceUrl": "https://ngbk.de/en/programm/termine/correspondance-darkness-camouflage-consciousness",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-16-der-kafka-code-transformers",
+    "title": "Der Kafka-Code: TRANSFORMERS",
+    "description": "Experimental music performance by the trio TRANSFORMERS for acoustic instruments, electronics, voices and sound objects, drawing on Kafka's world. Doors 20:00, start 20:30.",
+    "start": "2027-01-16T20:00",
+    "venueId": "panda-platforma",
+    "organiserIds": [
+      "panda-platforma"
+    ],
+    "category": "Music and sound",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€12 online / €15 box office"
+    },
+    "sourceUrl": "https://panda-platforma.berlin/events/der-kafka-code-transformers/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-17-karl-marx-allee",
+    "title": "Karl-Marx-Allee",
+    "description": "City walk by Ticket B along Karl-Marx-Allee on socialist urban planning and GDR architecture in East Berlin, linked to the museum's Josef Kaiser exhibition.",
+    "start": "2027-01-17T11:00",
+    "end": "2027-01-17T13:30",
+    "venueId": "galerie-im-turm-meeting-point",
+    "organiserIds": [
+      "berlinische-galerie"
+    ],
+    "category": "Talks and literature",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "unknown"
+    },
+    "sourceUrl": "https://berlinischegalerie.de/en/event/karl-marx-allee/",
+    "ticketUrl": "https://ticket-b.de/en/tour/karl-marx-allee-public-tour/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-17-films-by-ulrike-ottinger-paris-calligrammes-and-usinimage",
+    "title": "Films by Ulrike Ottinger: Paris Calligrammes and Usinimage",
+    "description": "Screening of Ottinger's documentary on her 1960s Paris years and a 1987 short on West Berlin's industrial architecture, followed by a talk with the filmmaker.",
+    "start": "2027-01-17T18:00",
+    "venueId": "akademie-der-kunste-hanseatenweg-studio",
+    "organiserIds": [
+      "akademie-der-kunste"
+    ],
+    "category": "Film",
+    "languages": [
+      "German"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€7.50 / €5 reduced"
+    },
+    "sourceUrl": "https://adk.de/en/programme/event-calendar/2027/01/films-by-ulrike-ottinger/596728",
+    "ticketUrl": "https://adk.eventim-inhouse.de/webshop/webticket/shop?event=20949",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-20-looking-at-carrie-mae-weems",
+    "title": "Looking at Carrie Mae Weems",
+    "description": "Dialogue tour with art historian Lina Mitschke and curator Boaz Levin, focusing on the Kitchen Table Series and on how institutions shape the way art is read.",
+    "start": "2027-01-20T18:00",
+    "end": "2027-01-20T19:00",
+    "venueId": "c-o-berlin",
+    "organiserIds": [
+      "c-o-berlin"
+    ],
+    "category": "Talks and literature",
+    "languages": [
+      "German"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "with exhibition ticket (€15 / €8)"
+    },
+    "sourceUrl": "https://co-berlin.org/en/events/looking-carrie-mae-weems",
+    "ticketUrl": "https://co-berlin.org/en/visit/event-tickets#/experience/BTM00020101761790556",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-21-the-story-of-the-poems-an-evening-for-peter-huchel",
+    "title": "The Story of the Poems: An Evening for Peter Huchel",
+    "description": "Evening for the new edition of Peter Huchel's complete poems: the editors in conversation with Lutz Seiler and Matthias Weichelt; Corinna Harfouch reads.",
+    "start": "2027-01-21T19:00",
+    "venueId": "akademie-der-kunste-pariser-platz-plenary-hall",
+    "organiserIds": [
+      "akademie-der-kunste"
+    ],
+    "category": "Talks and literature",
+    "languages": [
+      "German"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€7.50 / €5 reduced"
+    },
+    "sourceUrl": "https://adk.de/en/programme/event-calendar/2027/01/an-evening-for-peter-huchel/596682",
+    "ticketUrl": "https://adk.eventim-inhouse.de/webshop/webticket/shop?event=20923",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-23-nicolas-polli-intervention-to-make-everything-in-twenty-one",
+    "title": "Nicolas Polli – Intervention: To Make Everything in Twenty-One Days",
+    "description": "The artist turns the gallery into a temporary studio, building frames and displays in public ahead of his exhibition; an open workshop lets visitors join in.",
+    "start": "2027-01-23",
+    "end": "2027-02-03",
+    "venueId": "c-o-berlin",
+    "organiserIds": [
+      "c-o-berlin"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "unknown"
+    },
+    "sourceUrl": "https://co-berlin.org/en/programm/ausstellungen/nicolas-polli-intervention",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-23-the-architects-the-gdr-s-serious-postmodernism-in-context",
+    "title": "The Architects: The GDR's \"Serious Postmodernism\" in Context",
+    "description": "Book presentation and conversation with Kirsten Angermann and Oliver Elser on architecture in the GDR's last decade; a guided tour of the exhibition follows at 17:00.",
+    "start": "2027-01-23T15:00",
+    "venueId": "station-urbaner-kulturen-ngbk-hellersdorf",
+    "organiserIds": [
+      "ngbk"
+    ],
+    "category": "Talks and literature",
+    "languages": [
+      "German"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://ngbk.de/en/programm/termine/die-architekten-ernste-postmoderne-in-der-ddr",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-23-when-the-desert-grows-old-it-will-dream-of-bukhara",
+    "title": "When the desert grows old, it will dream of Bukhara",
+    "description": "Performative reading by Alexander Plotnikov of his new play about the Soviet conquest of Bukhara and a long family silence. In Russian with English subtitles.",
+    "start": "2027-01-23T19:00",
+    "venueId": "panda-platforma",
+    "organiserIds": [
+      "panda-platforma"
+    ],
+    "category": "Performance",
+    "languages": [
+      "Russian"
+    ],
+    "culturalAssociations": [
+      "Central Asian"
+    ],
+    "price": {
+      "type": "unknown"
+    },
+    "sourceUrl": "https://panda-platforma.berlin/events/when-the-desert-grows-old-it-will-dream-of-bukhara-2/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-26-kathe-kollwitz-prize-2026-teresa-margolles",
+    "title": "Käthe Kollwitz Prize 2026. Teresa Margolles",
+    "description": "Prize exhibition of the Mexican artist, with works on violence, displacement and poverty in Mexico, Venezuela and Colombia and on current youth protest in Germany.",
+    "start": "2027-01-26",
+    "end": "2027-02-28",
+    "venueId": "akademie-der-kunste-pariser-platz",
+    "organiserIds": [
+      "akademie-der-kunste"
+    ],
+    "category": "Exhibition",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "culturalAssociations": [
+      "Latin American"
+    ],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://adk.de/en/programme/event-calendar/2027/01/kathe-kollwitz-prize-2026-teresa-margolles/596730",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-27-trouble-in-the-east-festival-2027-day-1",
+    "title": "Trouble in the East Festival 2027 / Day 1",
+    "description": "First of three festival nights of improvised, jazz-related and electronic music, with Schnell, Hyonjoeng Park & Joel Grip and Decollage 3. Doors 20:00, start 20:30.",
+    "start": "2027-01-27T20:00",
+    "venueId": "panda-platforma",
+    "organiserIds": [
+      "panda-platforma"
+    ],
+    "category": "Festival",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€15 online / €20 box office"
+    },
+    "sourceUrl": "https://panda-platforma.berlin/events/trouble-in-the-east-festival-2027-day-1/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-30-state-of-disappointment",
+    "title": "State of Disappointment",
+    "description": "Group exhibition with nine artists on the democratic public sphere, political disappointment, border regimes and alternative futures. Opening Fri 29 Jan 2027, 18:00.",
+    "start": "2027-01-30",
+    "end": "2027-03-21",
+    "venueId": "ngbk",
+    "organiserIds": [
+      "ngbk"
+    ],
+    "category": "Exhibition",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://ngbk.de/en/programm/programm/state-of-disappointment",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-30-subkontinental-cinema-week-opening-night-with-rehmat",
+    "title": "Subkontinental Cinema Week: Opening Night with Rehmat",
+    "description": "Opening of a week of independent South Asian cinema with Gurvinder Singh's feature Rehmat (Punjabi and English, English subtitles), then a shared dinner for a donation.",
+    "start": "2027-01-30T17:30",
+    "end": "2027-01-30T22:00",
+    "venueId": "spore-initiative",
+    "organiserIds": [
+      "spore-initiative"
+    ],
+    "category": "Film",
+    "languages": [
+      "English"
+    ],
+    "culturalAssociations": [
+      "South Asian"
+    ],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://spore-initiative.org/en/programming/participate/subkontinental-cinema-week-opening-night-with-rehmat",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  }
+]

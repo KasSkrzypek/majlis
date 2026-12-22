@@ -1,0 +1,196 @@
+[
+  {
+    "id": "acud-galerie",
+    "name": "ACUD Galerie",
+    "website": "https://acudmachtneu.de",
+    "type": "independent space",
+    "description": "Independent art space with gallery, studio and club in the ACUD arts house on Veteranenstraße in Mitte.",
+    "notes": "No events confirmed. The programme page lists nothing after 13 Dec 2026 and the January 2027 month view is empty; the 2026 exhibition series ended 6 Dec. No winter-break notice on the page."
+  },
+  {
+    "id": "akademie-der-kunste",
+    "name": "Akademie der Künste",
+    "website": "https://www.adk.de/en/",
+    "type": "institution",
+    "description": "Artists' academy with exhibition and event venues at Pariser Platz and Hanseatenweg plus extensive archives.",
+    "notes": "Street addresses for Pariser Platz 4 and Hanseatenweg 10 are not printed on the event pages; added from general knowledge, please spot-check. Calendar was read only up to 27 Jan 2027. Not included: weekly German-language guided tours, the Kollwitz Prize ceremony (26 Jan, 19:00) and 'transmediale RFC 40 fragile currents' at Hanseatenweg (listed from 27 Jan, page not opened). 'Latin American' is set for the Bunster and Margolles shows because the Akademie's own text centres on Chile, and on Mexico, Venezuela and Colombia."
+  },
+  {
+    "id": "anorak",
+    "name": "anorak",
+    "website": "https://anorakanorak.com/",
+    "type": "collective",
+    "description": "Non-profit curatorial collective and art space in Tempelhof (Gottlieb-Dunkel-Str. 43/44, 8th floor) focused on artists' moving image, performance and sound.",
+    "notes": "No upcoming events. The 9 Dec 2026 screening was described on the site as their last event of the year, and nothing is announced for January 2027 yet."
+  },
+  {
+    "id": "ausland",
+    "name": "ausland",
+    "website": "https://ausland.berlin/",
+    "type": "independent space",
+    "description": "Independent venue in Prenzlauer Berg (Lychener Str. 60) for experimental music, film, literature and performance, also offering residencies.",
+    "notes": "Winter break: the site states no events from 21 Dec 2026 to 21 Jan 2027, and no later events are listed yet (https://ausland.berlin/event/ausland-winter-break)."
+  },
+  {
+    "id": "berlinische-galerie",
+    "name": "Berlinische Galerie",
+    "website": "https://berlinischegalerie.de/en/",
+    "type": "institution",
+    "description": "Berlin's state museum of modern art, photography and architecture, in Kreuzberg.",
+    "notes": "Closed Tuesdays. The English Corinth tour repeats on 2, 4, 9, 16 and 23 Jan 2027; only the 26 Dec date is listed. Price and language of the Karl-Marx-Allee walk (run by Ticket B, starts in Friedrichshain) are not stated on the museum page. Further running shows not included: Josef Kaiser, atelier le balto, collection display."
+  },
+  {
+    "id": "c-o-berlin",
+    "name": "C/O Berlin",
+    "website": "https://co-berlin.org/en",
+    "type": "institution",
+    "description": "Exhibition house for photography and visual media in the Amerika Haus in Charlottenburg.",
+    "notes": "Exhibition ticket price (€15 / €8) is taken from C/O's event pages, not the exhibition pages. Susanne Kriemann's After Nature Prize show (to 20 Jan 2027) and an After-Work Tour on 7 Jan 2027 also exist but were left out (limit of 6 / page not opened). Polli intervention price not stated."
+  },
+  {
+    "id": "daadgalerie",
+    "name": "daadgalerie",
+    "website": "https://www.berliner-kuenstlerprogramm.de",
+    "type": "institution",
+    "description": "Gallery of the DAAD Artists-in-Berlin Program in Kreuzberg, showing work by its international fellows.",
+    "notes": "No events confirmed. On 2026-12-22 both berliner-kuenstlerprogramm.de and daadgalerie.de redirected to daad-interim.de, a DAAD notice saying its systems are offline after a cyberattack on 17 December. No programme is reachable; retry later."
+  },
+  {
+    "id": "flutgraben",
+    "name": "Flutgraben",
+    "website": "https://flutgraben.org/",
+    "type": "independent space",
+    "description": "Artist-run studio house and association at Am Flutgraben 3 in Treptow hosting exhibitions, screenings, performances and a weekly community canteen.",
+    "notes": "Programme page (https://flutgraben.org/en/web/spree) says nothing is coming up and nothing is on right now; last listed event was 8 Dec 2026. The weekly Tuesday KantineU has no future dates listed."
+  },
+  {
+    "id": "gropius-bau",
+    "name": "Gropius Bau",
+    "website": "https://www.berlinerfestspiele.de/en/gropius-bau",
+    "type": "institution",
+    "description": "Exhibition hall for contemporary and modern art in Kreuzberg, run as part of the Berliner Festspiele.",
+    "notes": "Only the two running exhibitions (both close 17 Jan 2027) could be confirmed. The events calendar loads client-side and returned no listings, so talks/tours are missing. Next exhibitions open March 2027. The Kreuzberg show is framed around 'guest worker' migration; I set no culturalAssociations because the page text I saw names no specific community. Prices shown as '15 / reduced 10' without currency sign."
+  },
+  {
+    "id": "hkw",
+    "name": "HKW",
+    "website": "https://www.hkw.de/",
+    "type": "institution",
+    "description": "Federal cultural institution in Tiergarten presenting exhibitions, concerts, literature, film and discourse with a global outlook.",
+    "notes": "Calendar and 'upcoming projects' pages both show 0 results. Last 2026 projects ended by 12 Dec 2026. Next announced on the homepage: exhibition 'Worldmaking, Prologue: A Reckoning with Interbau 1957', opening 19 March 2027 (20 Mar - 20 Jun 2027), outside the window."
+  },
+  {
+    "id": "hotel-continental",
+    "name": "Hotel Continental",
+    "website": "https://artspaceinexile.org/",
+    "type": "independent space",
+    "description": "Centre for contemporary culture at Elsenstraße 87 in Treptow with a mission to support Ukrainian artists, offering production and presentation spaces.",
+    "notes": "No upcoming events confirmable. The /program page only shows the (undated, summer) VOLIA Independence Day festival; the site points to Instagram for the monthly programme, which I did not scrape."
+  },
+  {
+    "id": "ifa-galerie",
+    "name": "ifa Galerie",
+    "website": "https://www.ifa.de/en/art/ifa-gallery-berlin/",
+    "type": "institution",
+    "description": "Berlin gallery of the Institut für Auslandsbeziehungen, showing contemporary art with a focus on international cultural exchange.",
+    "notes": "No events confirmed. ifa.de answered HTTP 401 to automated requests, so nothing could be read from the official site. A search snippet of ifa's press page mentioned a show (working title 'Out of The Box – Action Body') from 16 Oct 2026 'to January 2027' without a closing date; not included because unconfirmed."
+  },
+  {
+    "id": "jiwar",
+    "name": "JIWAR",
+    "type": "independent space",
+    "notes": "Not verified: official website could not be confirmed. Could not identify an official website. jiwarspace.com exists but is a JavaScript-only page with no readable content (and is marked noindex), so I could not confirm it belongs to this organisation. Only third-party listings (Luma, Rausgegangen) were found; no events included."
+  },
+  {
+    "id": "kw-institute-for-contemporary-art",
+    "name": "KW Institute for Contemporary Art",
+    "website": "https://www.kw-berlin.de/",
+    "type": "institution",
+    "description": "Contemporary art institution in Berlin-Mitte showing exhibitions with an accompanying programme of talks, performances and workshops.",
+    "notes": "Four exhibitions (Susan Hiller, KOO JEONG A, Rafik Greiss, BPA// Undercurrents) all close 10 Jan 2027; events cluster 6-10 Jan 2027. Next exhibitions open 12 Feb 2027. Open Wed-Mon 11-19, closed Tue; site lists no holiday closures, so check before publishing. More events exist than the 6 chosen (tours, coffee cup and tarot readings, Free Thursday 7 Jan 16-21h)."
+  },
+  {
+    "id": "majal",
+    "name": "Majal",
+    "type": "community initiative",
+    "notes": "Not verified: official website could not be confirmed. No official website found. Only trace is a GoFundMe page by Meydan e.V. for a cafe/book point/community space called 'majal' at Sonnenallee 127 (Neukoelln), with no dated events; I could not confirm this is the organisation meant. majal.org is an unrelated organisation. Probably Instagram-only, which was out of scope."
+  },
+  {
+    "id": "multaka",
+    "name": "Multaka",
+    "website": "https://multaka.de/",
+    "type": "community initiative",
+    "description": "Berlin museum project in which guides lead dialogue-based tours in Arabic, Farsi, Dari, English and German through Museum Island museums and others.",
+    "notes": "No dated public events. The site only offers tours bookable on request (info@multaka.de); its news page still shows the December 2025 anniversary event. smb.museum event search for 'Multaka' returned 0 upcoming events. The site says the Museum für Islamische Kunst / Pergamonmuseum tours are paused until a partial reopening in spring 2027."
+  },
+  {
+    "id": "navenda-canda-rojava",
+    "name": "Navenda Çanda Rojava",
+    "type": "community initiative",
+    "notes": "Not verified: official website could not be confirmed. Web searches for the exact name returned nothing. Results only surfaced other Berlin Kurdish groups (e.g. Rojava-Netzwerk Berlin, Mittani Kunst- und Kulturzentrum e.V., Nav Berlin), which I cannot equate with this name. May be Instagram-only."
+  },
+  {
+    "id": "ngbk",
+    "name": "nGbK",
+    "website": "https://ngbk.de/",
+    "type": "institution",
+    "description": "Member-run art association in Mitte with a second location in Hellersdorf, producing exhibitions and events developed by project groups.",
+    "notes": "nGbK Mitte is closed 24, 25, 31 Dec 2026 and 1 Jan 2027; Hellersdorf closed 24 and 31 Dec. Also listed but not included: finissage of 'Palästina zwischen Augen' with curators' panel, 3 Jan 2027 15:00 (free, German/English); guided tour of 'The Architects', 23 Jan 2027 17:00. The 'Arab' tag on the Palestine exhibition is my nearest-fit label; the organiser's framing is Palestine and the Palestinian diaspora."
+  },
+  {
+    "id": "panda-platforma",
+    "name": "PANDA platforma",
+    "website": "https://panda-platforma.berlin",
+    "type": "independent space",
+    "description": "Independent venue in the Kulturbrauerei in Prenzlauer Berg for concerts, theatre, readings and exhibitions, with strong ties to Eastern European and post-Soviet scenes.",
+    "notes": "Programme resumes 12 Jan 2027; nothing listed for late December. Dates were checked against each event page's machine-readable start date (the visible long-form date on those pages is the posting date). Start times are door times where the page gives 'Doors 20:00 | Start 20:30'. No ticket links on the pages. More in the window: PANDAjazz: Karmelgebach (20 Jan), Vadik Korolev (22 Jan), UMZ UMZ (23 Jan), Trouble in the East Days 2 and 3 (29 and 30 Jan); Foaie Verde on 23 Jan is marked CANCELLED. 'Central Asian' for the Bukhara reading follows the organiser's description of the play's subject. Exhibition run dates for '(Non)return' are not stated."
+  },
+  {
+    "id": "rahaavi-studio",
+    "name": "Rahaavi Studio",
+    "website": "https://rahaavi.com/",
+    "type": "independent space",
+    "description": "Berlin-based studio for Persian dance, Pahlevani practice and cultural events rooted in Iranian traditions.",
+    "notes": "No events included. The site's embedded public calendar shows only recurring classes (Pahlevani class Wednesdays, party dance class Sundays) with no venue or price, sign-up via Telegram; the times shown on the site (17:00 / 16:00) differ by one hour from the calendar feed (18:00 / 17:00 Berlin). Two calendar entries 'Silkroad meets b106' (7 and 14 Jan 2027, theaterhaus Schöneweide) could not be confirmed as public events. Cultural framing would be Persian/Iranian."
+  },
+  {
+    "id": "savvy-contemporary",
+    "name": "SAVVY Contemporary",
+    "website": "https://savvy-contemporary.com/",
+    "type": "independent space",
+    "description": "Independent art space in Wedding, founded in 2009, with exhibitions, performances, a radio programme and archive projects.",
+    "notes": "No in-person events or exhibitions listed for the window. The fundraiser show 'A Future Held in Common' at SAVVY ended 20 Dec 2026 (the partner presentation at PSM Gallery runs until 23 Dec 2026). Only dated item is the weekly SAVVYZAAR radio broadcast (Sundays 16:00, e.g. 27 Dec 2026), not included because it is a broadcast. No 2027 programme published yet."
+  },
+  {
+    "id": "spore-initiative",
+    "name": "Spore Initiative",
+    "website": "https://spore-initiative.org/",
+    "type": "institution",
+    "description": "Neukölln cultural house for exhibitions, workshops, screenings and talks around climate justice, ecological regeneration and knowledge sharing.",
+    "notes": "House at Hermannstraße 86 is closed 23 Dec 2026 to 4 Jan 2027; programme resumes 5 Jan 2027. All programmes and exhibitions are free. Listings read from the site's own calendar feed (/en/api/events) and each event page. More January events exist than the 6 chosen (e.g. Soil Assembly #4 on 22-23 Jan, Seeds of Dignity 16 Jan, Scenes from the Divide 27 Jan, Unnatural Disasters 28 Jan, Times in Common exhibition until 6 Jun 2027). The 'Arab' label on the Palestine and Lebanon events is my nearest-fit mapping of the page's regional framing."
+  },
+  {
+    "id": "tehran-contemporary-sounds",
+    "name": "Tehran Contemporary Sounds",
+    "website": "https://tehrancontemporarysounds.com/",
+    "type": "festival",
+    "description": "Berlin-based platform, active since 2018, for experimental music and art by Iranian artists, running an annual festival, one-off concerts, an agency and a label.",
+    "notes": "No upcoming events. The 2026 festival ran 10-15 November 2026 and the newest entry on the site's events page is from June 2026. Nothing listed for Dec 2026 / Jan 2027."
+  },
+  {
+    "id": "tzkrti",
+    "name": "Tzkrtī",
+    "website": "https://tzkrti.com/",
+    "type": "promoter",
+    "description": "Online ticketing platform aimed at Arabic-speaking communities, used by Berlin Arabic club nights and concerts.",
+    "notes": "It is a ticketing platform, not an organiser. The discover page loads listings client-side and showed none to me; all category pages returned 'No events found'. No events could be confirmed. Worth a manual check in a browser."
+  },
+  {
+    "id": "villa-kuriosum",
+    "name": "Villa Kuriosum",
+    "website": "https://www.villakuriosum.net/",
+    "type": "independent space",
+    "description": "Independent cultural venue with a garden in Berlin-Lichtenberg hosting concerts, performances, markets and neighbourhood activities.",
+    "notes": "Events calendar says there are no upcoming events; last listed event was the Wintermarkt on 12 Dec 2026. Site mentions recurring Open Garden (1st and 3rd Friday, 15-18h) and Repair Kaffee (last Saturday, 14-18h) but gives no dated entries, so not included. Street address is not on the site (third parties say Scheffelstrasse 21)."
+  }
+]

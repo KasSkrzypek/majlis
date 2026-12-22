@@ -1,0 +1,31 @@
+---
+import EventsApp from '../components/EventsApp.tsx';
+import { loadEvents, loadVocab } from '../lib/data';
+import { berlinToday } from '../lib/dates';
+import '../styles/global.css';
+
+const buildToday = berlinToday();
+const events = loadEvents(buildToday);
+const vocab = loadVocab();
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Majlis: cultural events in Berlin</title>
+    <!-- Personal project for now: keep it out of search engines. Remove to make it findable. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta
+      name="description"
+      content="An independent listing of cultural events in Berlin: exhibitions, music, film, talks and more, from independent spaces to the big houses."
+    />
+  </head>
+  <body>
+    <EventsApp client:load events={events} vocab={vocab} buildToday={buildToday} />
+    <noscript>
+      <p class="noscript">Filters and saved events need JavaScript; the list above still works without it.</p>
+    </noscript>
+  </body>
+</html>

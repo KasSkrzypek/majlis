@@ -1,0 +1,589 @@
+/* "Sketch" look: cream paper, charcoal ink, magenta accent, condensed capitals and
+   hand-drawn rules. Fonts are self-hosted (no requests to Google). */
+@import '@fontsource/barlow-semi-condensed/500.css';
+@import '@fontsource/barlow-semi-condensed/600.css';
+@import '@fontsource/barlow-semi-condensed/700.css';
+@import '@fontsource/barlow-semi-condensed/800.css';
+@import '@fontsource/vazirmatn/arabic-500.css';
+@import '@fontsource/vazirmatn/arabic-800.css';
+
+:root {
+  --paper: #fdfbe4;
+  --ink: #33343a;
+  --muted: #55565e;
+  --line: rgba(51, 52, 58, 0.3);
+  --accent: #d4157a;
+  --accent-ink: #ffffff;
+  --highlight: #e6c81e;
+
+  /* Barlow has no Arabic-script glyphs, so those fall through to Vazirmatn. */
+  --font: 'Barlow Semi Condensed', 'Vazirmatn', system-ui, sans-serif;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.75rem;
+  --space-7: 3rem;
+
+  --measure: 46rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.35;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+fieldset {
+  border: 0;
+  min-width: 0;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.app {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: var(--space-1) var(--space-5) var(--space-7);
+}
+
+/* Hand-drawn rule */
+.squiggle {
+  display: block;
+  width: 100%;
+  height: 8px;
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+
+/* Top bar */
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 var(--space-4);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.brand__script {
+  font-family: 'Vazirmatn', sans-serif;
+  font-weight: 800;
+  font-size: 1.875rem;
+  line-height: 1.3;
+}
+
+.brand__mark {
+  width: 7px;
+  height: 7px;
+  background: var(--accent);
+  transform: rotate(45deg);
+}
+
+.brand__name {
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.nav {
+  display: flex;
+  gap: var(--space-5);
+}
+
+.nav__item {
+  min-height: 44px;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.nav__item[aria-current='page'] {
+  font-weight: 800;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 4px;
+  text-underline-offset: 7px;
+}
+
+.nav__count {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+
+/* Page title */
+.title {
+  margin-top: var(--space-6);
+  font-weight: 800;
+  font-size: clamp(5rem, 16vw, 7.5rem);
+  line-height: 0.86;
+  letter-spacing: -0.005em;
+  text-transform: uppercase;
+}
+
+.tagline {
+  margin-top: var(--space-3);
+  max-width: 28rem;
+  color: var(--muted);
+}
+
+/* Chips: time range and filter options */
+.ranges,
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.ranges {
+  margin: var(--space-5) 0 var(--space-3);
+}
+
+.chip {
+  min-height: 44px;
+  padding: 0 var(--space-3);
+  border: 2px solid var(--ink);
+  background: var(--paper);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.chip[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 800;
+}
+
+/* Active filters and the filter button */
+.active {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--space-5);
+}
+
+.active__item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.active__item svg {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+
+.filters-toggle,
+.link {
+  min-height: 44px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+
+.filters-toggle {
+  margin-inline-start: auto;
+}
+
+/* Filters: closed until asked for. A full-screen sheet on phones, an inline panel on wider screens. */
+.filters {
+  display: none;
+}
+
+.filters--open {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  padding: var(--space-3) var(--space-5) var(--space-5);
+  background: var(--paper);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.filters__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.filters__title {
+  font-weight: 800;
+  font-size: 3.5rem;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+.filters__close {
+  min-width: 64px;
+  min-height: 44px;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.filters__rule {
+  padding-top: var(--space-2);
+}
+
+.filter-group {
+  margin-top: var(--space-6);
+}
+
+.filter-group legend {
+  margin-bottom: var(--space-3);
+  font-weight: 700;
+  font-size: 0.9375rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.filters__foot {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-top: auto;
+  padding-top: var(--space-6);
+}
+
+.filters__show {
+  flex: 1;
+  min-height: 52px;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+@media (min-width: 48rem) {
+  .filters__head,
+  .filters__rule,
+  .filters__foot {
+    display: none;
+  }
+
+  .filters--open {
+    display: block;
+    position: static;
+    padding: 0 0 var(--space-5);
+    overflow: visible;
+  }
+
+  .filter-group {
+    margin-top: var(--space-5);
+  }
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 44px;
+  /* Sits tight under the filter row so the controls read as one block. */
+  margin-top: calc(-1 * var(--space-2));
+  color: var(--muted);
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.summary .link {
+  color: var(--ink);
+}
+
+/* Day sections */
+.day {
+  margin-top: var(--space-6);
+}
+
+.day__heading {
+  margin-bottom: 2px;
+  font-weight: 800;
+  font-size: 1.75rem;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.day__today {
+  font-weight: 700;
+  font-size: 0.9375rem;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+/* Event rows */
+.cards > li + li {
+  border-top: 1px solid var(--line);
+}
+
+.card {
+  position: relative;
+  display: flex;
+  gap: var(--space-3);
+  padding: 14px 0;
+}
+
+.card__time {
+  flex: none;
+  width: 56px;
+  padding-top: 2px;
+  font-weight: 700;
+  font-size: 1.125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.card__body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.card__when {
+  font-weight: 700;
+  font-size: 0.9375rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.card__title {
+  font-weight: 800;
+  font-size: 1.375rem;
+  line-height: 1.08;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+/* Arabic-script titles: no capitals to lean on, so more size and air. */
+.card__title--script {
+  font-family: 'Vazirmatn', var(--font);
+  font-size: 1.6875rem;
+  line-height: 1.6;
+  letter-spacing: 0;
+}
+
+.card__title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* The whole row is the link; the save button sits above it. */
+.card__title a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.card__title a:hover,
+.card__title a:focus-visible {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.card--cancelled .card__title {
+  color: var(--muted);
+  text-decoration: line-through;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 3px;
+}
+
+.card__meta {
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+.card__cancelled {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.price {
+  font-weight: 700;
+}
+
+.price--highlight {
+  padding: 0 5px;
+  background: var(--highlight);
+  color: var(--ink);
+}
+
+.card__desc {
+  max-width: 36rem;
+  margin-top: var(--space-1);
+}
+
+.card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+  margin-top: var(--space-1);
+}
+
+.tag {
+  font-weight: 700;
+  font-size: 0.875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tag + .tag::before {
+  content: '/';
+  margin-inline-end: var(--space-3);
+  color: var(--accent);
+}
+
+.card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-top: var(--space-1);
+}
+
+.card__checked {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.save {
+  position: relative; /* above the row link */
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: 0 var(--space-3);
+  border: 2px solid var(--ink);
+  background: var(--paper);
+  font-weight: 700;
+  font-size: 0.9375rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.save[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.next {
+  min-height: 44px;
+  margin-top: var(--space-6);
+  color: var(--accent);
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.empty {
+  margin-top: var(--space-6);
+  padding: var(--space-5);
+  border: 2px dashed var(--ink);
+}
+
+.footer {
+  margin-top: var(--space-7);
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.footer p {
+  max-width: 34rem;
+  margin-top: var(--space-3);
+}
+
+.noscript {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-5);
+  color: var(--muted);
+}

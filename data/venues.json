@@ -1,0 +1,98 @@
+[
+  {
+    "id": "akademie-der-kunste-hanseatenweg-clubroom",
+    "name": "Akademie der Künste, Hanseatenweg (Clubroom)",
+    "address": "Hanseatenweg 10, 10557 Berlin",
+    "district": "Tiergarten"
+  },
+  {
+    "id": "akademie-der-kunste-hanseatenweg-studio",
+    "name": "Akademie der Künste, Hanseatenweg (Studio)",
+    "address": "Hanseatenweg 10, 10557 Berlin",
+    "district": "Tiergarten"
+  },
+  {
+    "id": "akademie-der-kunste-pariser-platz",
+    "name": "Akademie der Künste, Pariser Platz",
+    "address": "Pariser Platz 4, 10117 Berlin",
+    "district": "Mitte"
+  },
+  {
+    "id": "akademie-der-kunste-pariser-platz-max-liebermann-hall",
+    "name": "Akademie der Künste, Pariser Platz (Max Liebermann Hall)",
+    "address": "Pariser Platz 4, 10117 Berlin",
+    "district": "Mitte"
+  },
+  {
+    "id": "akademie-der-kunste-pariser-platz-plenary-hall",
+    "name": "Akademie der Künste, Pariser Platz (Plenary Hall)",
+    "address": "Pariser Platz 4, 10117 Berlin",
+    "district": "Mitte"
+  },
+  {
+    "id": "archives-of-the-akademie-der-kunste",
+    "name": "Archives of the Akademie der Künste",
+    "address": "Robert-Koch-Platz 10, 10115 Berlin",
+    "district": "Mitte"
+  },
+  {
+    "id": "berlinische-galerie",
+    "name": "Berlinische Galerie",
+    "address": "Alte Jakobstraße 124–128, 10969 Berlin",
+    "district": "Kreuzberg"
+  },
+  {
+    "id": "c-o-berlin",
+    "name": "C/O Berlin",
+    "address": "Hardenbergstraße 22–24, 10623 Berlin",
+    "district": "Charlottenburg"
+  },
+  {
+    "id": "c-o-berlin-education",
+    "name": "C/O Berlin Education",
+    "address": "Hardenbergstraße 19, 10623 Berlin",
+    "district": "Charlottenburg"
+  },
+  {
+    "id": "galerie-im-turm-meeting-point",
+    "name": "Galerie im Turm (meeting point)",
+    "address": "Frankfurter Tor 1, 10243 Berlin",
+    "district": "Friedrichshain"
+  },
+  {
+    "id": "gropius-bau",
+    "name": "Gropius Bau",
+    "address": "Niederkirchnerstraße 7, 10963 Berlin",
+    "district": "Kreuzberg"
+  },
+  {
+    "id": "kw-institute-for-contemporary-art",
+    "name": "KW Institute for Contemporary Art",
+    "address": "Auguststraße 69, 10117 Berlin",
+    "district": "Mitte"
+  },
+  {
+    "id": "ngbk",
+    "name": "nGbK",
+    "address": "Karl-Liebknecht-Str. 11/13, 10178 Berlin",
+    "district": "Mitte"
+  },
+  {
+    "id": "panda-platforma",
+    "name": "PANDA platforma",
+    "address": "Knaackstr. 97, 10435 Berlin",
+    "district": "Prenzlauer Berg"
+  },
+  {
+    "id": "spore-initiative",
+    "name": "Spore Initiative",
+    "address": "Hermannstraße 86, 12051 Berlin",
+    "district": "Neukölln"
+  },
+  {
+    "id": "station-urbaner-kulturen-ngbk-hellersdorf",
+    "name": "station urbaner kulturen / nGbK Hellersdorf",
+    "address": "Auerbacher Ring 41, 12619 Berlin",
+    "district": "Hellersdorf"
+  }
+]
