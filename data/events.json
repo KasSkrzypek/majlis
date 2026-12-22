@@ -27,6 +27,55 @@
     }
   },
   {
+    "id": "2026-06-07-times-in-common",
+    "title": "Times in Common",
+    "description": "Participatory exhibition where artists, neighbours and experts share ongoing practices, from seed saving and textile work to storytelling and food. Closed 23 Dec to 4 Jan.",
+    "start": "2026-06-07",
+    "end": "2027-06-06",
+    "venueId": "spore-initiative",
+    "organiserIds": [
+      "spore-initiative"
+    ],
+    "category": "Exhibition",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://spore-initiative.org/en/programming/participate/times-in-common-exhibition",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-08-28-josef-kaiser-building-for-the-gdr",
+    "title": "Josef Kaiser. Building for the GDR",
+    "description": "Exhibition on the architect Josef Kaiser (1910-1991) with drawings, photographs, films and models, including his buildings on Karl-Marx-Allee.",
+    "start": "2026-08-28",
+    "end": "2027-02-01",
+    "venueId": "berlinische-galerie",
+    "organiserIds": [
+      "berlinische-galerie"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€14 / €7 reduced"
+    },
+    "sourceUrl": "https://berlinischegalerie.de/en/exhibitions/current/josef-kaiser/",
+    "ticketUrl": "https://berlinischegalerie.de/en/tickets/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
     "id": "2026-09-10-kreuzberg-kunst-und-migration-seit-1960",
     "title": "Kreuzberg: Kunst und Migration seit 1960",
     "description": "Group show of around 130 works on the experiences of so-called guest workers and later generations in Kreuzberg: migration, exile, housing, racism, resistance and solidarity.",
@@ -138,6 +187,29 @@
       "type": "free"
     },
     "sourceUrl": "https://ngbk.de/en/programm/programm/die-architekten",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-09-12-susanne-kriemann-im-fieber-der-sonne-flattern-schmetterlinge",
+    "title": "Susanne Kriemann: Im Fieber der Sonne flattern Schmetterlinge im Bauch",
+    "description": "After Nature Prize 26 show: photographs and works made with plants and materials from former uranium mining landscapes in Saxony, Thuringia and the Limousin in France.",
+    "start": "2026-09-12",
+    "end": "2027-01-20",
+    "venueId": "c-o-berlin",
+    "organiserIds": [
+      "c-o-berlin"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€15 / €8 reduced"
+    },
+    "sourceUrl": "https://co-berlin.org/en/program/exhibitions/susanne-kriemann",
     "verification": {
       "status": "verified",
       "lastChecked": "2026-12-22"
@@ -264,6 +336,29 @@
     }
   },
   {
+    "id": "2026-10-17-koo-jeong-a-ousssean",
+    "title": "KOO JEONG A – OUSSSEAN",
+    "description": "Exhibition of key works from past decades by KOO JEONG A, rearranged for KW, including shaking walls, magnet towers and phosphorescent paintings.",
+    "start": "2026-10-17",
+    "end": "2027-01-10",
+    "venueId": "kw-institute-for-contemporary-art",
+    "organiserIds": [
+      "kw-institute-for-contemporary-art"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€10 / €6 reduced"
+    },
+    "sourceUrl": "https://www.kw-berlin.de/en/exhibitions/koo-jeong-a-ousssean",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
     "id": "2026-11-12-dancing-between-worlds-patricio-bunster-in-chile-and-german",
     "title": "Dancing Between Worlds: Patricio Bunster in Chile and Germany",
     "description": "Panel exhibition on the Chilean dancer and choreographer Patricio Bunster, who worked in exile in the GDR after the 1973 coup. Closed 23 December to 3 January.",
@@ -331,6 +426,29 @@
       "text": "€14 / €7 reduced"
     },
     "sourceUrl": "https://berlinischegalerie.de/en/exhibitions/current/neozoon/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2026-12-05-bpa-exhibition-2026-undercurrents",
+    "title": "BPA// Exhibition 2026 – Undercurrents",
+    "description": "Group show by ten artists of the Berlin program for artists, using film, installation, painting and performance to look at systems and infrastructures that shape social life.",
+    "start": "2026-12-05",
+    "end": "2027-01-10",
+    "venueId": "kw-institute-for-contemporary-art",
+    "organiserIds": [
+      "kw-institute-for-contemporary-art"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€10 / €6 reduced"
+    },
+    "sourceUrl": "https://www.kw-berlin.de/en/exhibitions/bpa-exhibition-2026-undercurrents",
     "verification": {
       "status": "verified",
       "lastChecked": "2026-12-22"
@@ -412,6 +530,80 @@
     }
   },
   {
+    "id": "2027-01-03-palastina-zwischen-augen-finissage",
+    "title": "Palästina zwischen Augen: Finissage",
+    "description": "Closing event of the exhibition with a panel discussion by the curators, moderated by Fadi Abdelnour.",
+    "start": "2027-01-03T15:00",
+    "venueId": "ngbk",
+    "organiserIds": [
+      "ngbk"
+    ],
+    "category": "Talks and literature",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "culturalAssociations": [
+      "Palestinian"
+    ],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://ngbk.de/en/programm/termine/palaestina-zwischen-augen-finissage",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-07-free-thursday",
+    "title": "Free Thursday",
+    "description": "Monthly late opening with free admission to all KW exhibitions from 16:00 to 21:00.",
+    "start": "2027-01-07T16:00",
+    "end": "2027-01-07T21:00",
+    "venueId": "kw-institute-for-contemporary-art",
+    "organiserIds": [
+      "kw-institute-for-contemporary-art"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://www.kw-berlin.de/en/events/free-thursday-free-admission-amp-long-opening-hours",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-07-after-work-tour-drink",
+    "title": "After-Work Tour + Drink",
+    "description": "Evening guided tour of the current exhibitions with a drink included. Tickets are booked online.",
+    "start": "2027-01-07T19:00",
+    "end": "2027-01-07T21:00",
+    "venueId": "c-o-berlin",
+    "organiserIds": [
+      "c-o-berlin"
+    ],
+    "category": "Talks and literature",
+    "languages": [
+      "German"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€25 including exhibition and drink"
+    },
+    "sourceUrl": "https://co-berlin.org/en/node/1129",
+    "ticketUrl": "https://co-berlin.org/de/besuch/veranstaltungstickets#/experience/BTM00020101196550651",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
     "id": "2027-01-08-palm-readings",
     "title": "Palm Readings",
     "description": "One-on-one palm reading sessions offered alongside the Susan Hiller exhibition, which participants visit first. Registration by email required.",
@@ -458,6 +650,29 @@
     },
     "sourceUrl": "https://www.kw-berlin.de/en/events/703863457-concert",
     "ticketUrl": "https://kw-shop.visitate.net/de/tickets/2045",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-09-quiet-hours",
+    "title": "Quiet Hours",
+    "description": "Calm museum visit with reduced light and noise and no guided tours, held on the second Saturday of each month during the Lovis Corinth exhibition.",
+    "start": "2027-01-09T10:00",
+    "end": "2027-01-09T12:00",
+    "venueId": "berlinische-galerie",
+    "organiserIds": [
+      "berlinische-galerie"
+    ],
+    "category": "Exhibition",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "Included in museum admission (€14 / €7 reduced)"
+    },
+    "sourceUrl": "https://berlinischegalerie.de/en/event/quiet-hours/",
     "verification": {
       "status": "verified",
       "lastChecked": "2026-12-22"
@@ -519,6 +734,7 @@
     "title": "Sickness International – Protocol: Revolution (A child comes into the world)",
     "description": "Lecture performance in which an intruder takes over an installation modelled on Chile's 1970s Cybersyn planning project. Part of the BPA// show Undercurrents. Online registration.",
     "start": "2027-01-09T16:00",
+    "end": "2027-01-09T16:30",
     "venueId": "kw-institute-for-contemporary-art",
     "organiserIds": [
       "kw-institute-for-contemporary-art"
@@ -533,6 +749,32 @@
       "text": "registration required"
     },
     "sourceUrl": "https://www.kw-berlin.de/en/events/sickness-international-protocol-revolution-a-child-comes-into-the-world",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-09-lauryn-youden-gravel-soaked-ribbon",
+    "title": "Lauryn Youden – gravel-soaked ribbon",
+    "description": "Reading performance of about 30 minutes with music: fictional diary entries imagine the private life of architect Eileen Gray in Paris. Entry from 16:30; online registration.",
+    "start": "2027-01-09T17:00",
+    "end": "2027-01-09T17:30",
+    "venueId": "kw-institute-for-contemporary-art",
+    "organiserIds": [
+      "kw-institute-for-contemporary-art"
+    ],
+    "category": "Performance",
+    "languages": [
+      "English"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free",
+      "text": "registration required"
+    },
+    "sourceUrl": "https://www.kw-berlin.de/en/events/lauryn-youden-gravel-soaked-ribbon",
+    "ticketUrl": "https://www.tickettailor.com/events/kwinstituteforcontemporaryart/2572870",
     "verification": {
       "status": "verified",
       "lastChecked": "2026-12-22"
@@ -611,7 +853,7 @@
   {
     "id": "2027-01-14-palestine-study-forum",
     "title": "Palestine Study Forum",
-    "description": "Student-led colloquium for discussing BA, MA and PhD research related to Palestine. Meets every other Thursday from 14 January; for adults, registration required.",
+    "description": "Student-led colloquium for discussing BA, MA and PhD research related to Palestine. Every other Thursday from 14 January; registration required. The page says it meets off campus.",
     "start": "2027-01-14T17:30",
     "end": "2027-01-14T19:30",
     "venueId": "spore-initiative",
@@ -712,6 +954,30 @@
     }
   },
   {
+    "id": "2027-01-15-real-world-conservation-through-the-lens-of-malaysian-sea-turtles",
+    "title": "Real-World Conservation: Through the Lens of Malaysian Sea Turtles",
+    "description": "Talk and Q&A with the director of the Juara Turtle Project on Tioman Island about protecting sea turtles with a small team and a tight budget. All ages.",
+    "start": "2027-01-15T18:00",
+    "end": "2027-01-15T19:30",
+    "venueId": "spore-initiative",
+    "organiserIds": [
+      "spore-initiative"
+    ],
+    "category": "Talks and literature",
+    "languages": [
+      "English"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://spore-initiative.org/en/programming/participate/real-world-conservation-through-the-lens-of-malaysian-sea-turtles",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
     "id": "2027-01-15-six-years-the-generativization-of-the-arts-2018-2024",
     "title": "Six Years. The Generativization of the Arts, 2018–2024",
     "description": "Book premiere with reading and talk on how artists worked with generative AI in its first years, with the editors Jenni Bohn and Daniel Falb and guests.",
@@ -751,6 +1017,58 @@
       "text": "€13 online / €15 box office"
     },
     "sourceUrl": "https://panda-platforma.berlin/events/marenera-pizzica-italienische-volksmusik/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-16-seeds-of-dignity",
+    "title": "Seeds of Dignity",
+    "description": "Screening of a 30-minute film about seed farmers in Lebanon (Arabic and English, English subtitles), then a talk and Q&A on food security in southern Lebanon. Registration required.",
+    "start": "2027-01-16T15:00",
+    "end": "2027-01-16T18:00",
+    "venueId": "spore-initiative",
+    "organiserIds": [
+      "spore-initiative"
+    ],
+    "category": "Film",
+    "languages": [
+      "English"
+    ],
+    "culturalAssociations": [
+      "Lebanese"
+    ],
+    "price": {
+      "type": "free",
+      "text": "registration required"
+    },
+    "sourceUrl": "https://spore-initiative.org/en/programming/participate/seeds-of-dignity",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-16-women-s-collectives-and-the-creation-of-stories",
+    "title": "Women's Collectives and the Creation of Stories",
+    "description": "Storytelling workshop for women* with guests from women's collectives in Bhopal, India, and La Paz, Honduras. For adults; registration by email required.",
+    "start": "2027-01-16T15:00",
+    "end": "2027-01-16T17:00",
+    "venueId": "spore-initiative",
+    "organiserIds": [
+      "spore-initiative"
+    ],
+    "category": "Workshop",
+    "languages": [
+      "English"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free",
+      "text": "registration required"
+    },
+    "sourceUrl": "https://spore-initiative.org/en/programming/participate/womens-collectives-and-the-creation-of-stories",
     "verification": {
       "status": "verified",
       "lastChecked": "2026-12-22"
@@ -877,6 +1195,28 @@
     }
   },
   {
+    "id": "2027-01-20-pandajazz-karmelgebach",
+    "title": "PANDAjazz: Karmelgebach",
+    "description": "Improvised jazz by the Icelandic-German quartet Karmelgebach, playing together again after a break. Doors 20:00, start 20:30.",
+    "start": "2027-01-20T20:00",
+    "venueId": "panda-platforma",
+    "organiserIds": [
+      "panda-platforma"
+    ],
+    "category": "Music and sound",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€10"
+    },
+    "sourceUrl": "https://panda-platforma.berlin/events/pandajazz-karmelgebach/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
     "id": "2027-01-21-the-story-of-the-poems-an-evening-for-peter-huchel",
     "title": "The Story of the Poems: An Evening for Peter Huchel",
     "description": "Evening for the new edition of Peter Huchel's complete poems: the editors in conversation with Lutz Seiler and Matthias Weichelt; Corinna Harfouch reads.",
@@ -896,6 +1236,52 @@
     },
     "sourceUrl": "https://adk.de/en/programme/event-calendar/2027/01/an-evening-for-peter-huchel/596682",
     "ticketUrl": "https://adk.eventim-inhouse.de/webshop/webticket/shop?event=20923",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-22-exile-journals",
+    "title": "Exile Journals",
+    "description": "Guided tour of the Akademie library with rare exile journals from 1933 to 1945 on display. Meeting point in the foyer; places limited, registration by email required.",
+    "start": "2027-01-22T16:00",
+    "venueId": "akademie-der-kunste-pariser-platz",
+    "organiserIds": [
+      "akademie-der-kunste"
+    ],
+    "category": "Talks and literature",
+    "languages": [
+      "German"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free",
+      "text": "registration required"
+    },
+    "sourceUrl": "https://www.adk.de/en/programme/event-calendar/2027/01/exile-journals/596687",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-22-vadik-korolev-solo-album-presentation",
+    "title": "Vadik Korolev – Solo Album Presentation",
+    "description": "Singer Vadik Korolev presents his second solo album with multi-instrumentalist Denis Lipatov, staged by Alexander Plotnikov. Doors 20:00, start 20:30.",
+    "start": "2027-01-22T20:00",
+    "venueId": "panda-platforma",
+    "organiserIds": [
+      "panda-platforma"
+    ],
+    "category": "Music and sound",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€23 online / €25 box office"
+    },
+    "sourceUrl": "https://panda-platforma.berlin/events/vadik-korolev/",
     "verification": {
       "status": "verified",
       "lastChecked": "2026-12-22"
@@ -947,6 +1333,29 @@
     }
   },
   {
+    "id": "2027-01-23-the-architects-guided-tour",
+    "title": "The Architects: Guided Tour",
+    "description": "Guided tour of the exhibition The Architects in Hellersdorf, led by curator Jochen Becker. Follows the book presentation at 15:00.",
+    "start": "2027-01-23T17:00",
+    "venueId": "station-urbaner-kulturen-ngbk-hellersdorf",
+    "organiserIds": [
+      "ngbk"
+    ],
+    "category": "Talks and literature",
+    "languages": [
+      "German"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://ngbk.de/en/programm/termine/die-architekten-fuehrung-2",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
     "id": "2027-01-23-when-the-desert-grows-old-it-will-dream-of-bukhara",
     "title": "When the desert grows old, it will dream of Bukhara",
     "description": "Performative reading by Alexander Plotnikov of his new play about the Soviet conquest of Bukhara and a long family silence. In Russian with English subtitles.",
@@ -966,6 +1375,28 @@
       "type": "unknown"
     },
     "sourceUrl": "https://panda-platforma.berlin/events/when-the-desert-grows-old-it-will-dream-of-bukhara-2/",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-23-umz-umz",
+    "title": "UMZ UMZ",
+    "description": "Club night running from house and UK garage to drum and bass, ending with a joint set by all the DJs. Doors 23:00.",
+    "start": "2027-01-23T23:00",
+    "venueId": "panda-platforma",
+    "organiserIds": [
+      "panda-platforma"
+    ],
+    "category": "Music and sound",
+    "languages": [],
+    "culturalAssociations": [],
+    "price": {
+      "type": "paid",
+      "text": "€10 online / €15 box office"
+    },
+    "sourceUrl": "https://panda-platforma.berlin/events/umz-umz/",
     "verification": {
       "status": "verified",
       "lastChecked": "2026-12-22"
@@ -993,6 +1424,30 @@
       "type": "free"
     },
     "sourceUrl": "https://adk.de/en/programme/event-calendar/2027/01/kathe-kollwitz-prize-2026-teresa-margolles/596730",
+    "verification": {
+      "status": "verified",
+      "lastChecked": "2026-12-22"
+    }
+  },
+  {
+    "id": "2027-01-26-presentation-of-the-2026-kathe-kollwitz-prize-to-teresa-margolles",
+    "title": "Presentation of the 2026 Käthe Kollwitz Prize to Teresa Margolles",
+    "description": "Award ceremony for the 2026 Käthe Kollwitz Prize, given to the artist Teresa Margolles, on the opening day of her prize exhibition.",
+    "start": "2027-01-26T19:00",
+    "venueId": "akademie-der-kunste-pariser-platz-plenary-hall",
+    "organiserIds": [
+      "akademie-der-kunste"
+    ],
+    "category": "Talks and literature",
+    "languages": [
+      "German",
+      "Spanish"
+    ],
+    "culturalAssociations": [],
+    "price": {
+      "type": "free"
+    },
+    "sourceUrl": "https://www.adk.de/en/programme/event-calendar/2027/01/presentation-of-the-2026-kaethe-kollwitz-prize-to-teresa-margolles/596725",
     "verification": {
       "status": "verified",
       "lastChecked": "2026-12-22"
